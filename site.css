@@ -46,15 +46,15 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 var(--sans); }
-a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+a { color: var(--green); text-decoration-thickness: 1px; text-underline-offset: .22em; }
 a:hover { color: var(--green); }
 a:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; border-radius: 2px; }
 .shell { width: min(1120px, calc(100% - 56px)); margin: 0 auto; }
 .topbar { display: flex; align-items: center; justify-content: space-between; padding: 17px 0; border-bottom: 1px solid var(--line); }
-.wordmark { font-size: .84rem; font-weight: 720; letter-spacing: .04em; text-decoration: none; }
+.wordmark { color: var(--ink); font-size: .84rem; font-weight: 720; letter-spacing: .04em; text-decoration: none; }
 .wordmark span { color: var(--green); }
 nav { display: flex; align-items: center; gap: 25px; font-size: .84rem; color: var(--muted); }
-nav a { text-decoration: none; }
+nav a { color: var(--muted); text-decoration: none; }
 .theme-toggle { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 34px; padding: 6px; border: 1px solid var(--line); border-radius: 3px; background: transparent; color: var(--ink); cursor: pointer; }
 .theme-toggle svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .theme-toggle:hover { border-color: var(--green); color: var(--green); }
