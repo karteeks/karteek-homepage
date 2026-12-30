@@ -209,8 +209,10 @@ page = '''<!doctype html>
     <main>
       <header class="page-heading">
         <h1>Publications</h1>
-        <p>A record of my publications (courtesy of DBLP): <a href="https://dblp.org/pid/16/9960.html">DBLP Karteek Sreenivasaiah</a></p>
+        <p>A record of my publications (courtesy of DBLP): <a href="https://dblp.org/pid/16/9960.html">DBLP Karteek Sreenivasaiah.</a></p>
       </header>
+      Please note that authors are ordered by last name 
+      (<a href="https://en.wikipedia.org/wiki/Academic_authorship#Authorship_in_mathematics">"Hardy-Littlewood rule"</a>).
       ''' + render(entries) + '''
     </main>
     <footer><span>© 2026 Karteek Sreenivasaiah</span><span>University of Liverpool · School of Computer Science and Informatics</span></footer>
